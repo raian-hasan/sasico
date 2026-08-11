@@ -9,12 +9,9 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-red-600: oklch(57.7% 0.245 27.325);
     --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
-    --text-2xl: 1.5rem;
-    --text-2xl--line-height: calc(2 / 1.5);
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
@@ -294,9 +291,6 @@
   .ml-1\.5 {
     margin-left: calc(var(--spacing) * 1.5);
   }
-  .ml-2 {
-    margin-left: calc(var(--spacing) * 2);
-  }
   .ml-3 {
     margin-left: calc(var(--spacing) * 3);
   }
@@ -339,20 +333,11 @@
   .w-\[50px\] {
     width: 50px;
   }
-  .w-\[290px\] {
-    width: 290px;
+  .w-\[500px\] {
+    width: 500px;
   }
   .w-full {
     width: 100%;
-  }
-  .max-w-\[50p\] {
-    max-width: 50p;
-  }
-  .max-w-\[290\] {
-    max-width: 290;
-  }
-  .max-w-\[290px\] {
-    max-width: 290px;
   }
   .max-w-\[500px\] {
     max-width: 500px;
@@ -432,9 +417,6 @@
   .rounded-\[10px\] {
     border-radius: 10px;
   }
-  .rounded-\[15\] {
-    border-radius: 15;
-  }
   .rounded-\[15px\] {
     border-radius: 15px;
   }
@@ -470,9 +452,6 @@
   .border-\[\#EEEEEE\] {
     border-color: #EEEEEE;
   }
-  .border-\[\#\] {
-    border-color: #;
-  }
   .border-\[\#b2bec3\] {
     border-color: #b2bec3;
   }
@@ -481,9 +460,6 @@
   }
   .border-white {
     border-color: var(--color-white);
-  }
-  .border-b-\[\#22262E\] {
-    border-bottom-color: #22262E;
   }
   .bg-\[\#0E1421\] {
     background-color: #0E1421;
@@ -500,12 +476,6 @@
   .bg-\[\#F1FEE1\] {
     background-color: #F1FEE1;
   }
-  .bg-\[url9\] {
-    background-color: url9;
-  }
-  .bg-\[url\] {
-    background-color: url;
-  }
   .bg-black {
     background-color: var(--color-black);
   }
@@ -520,21 +490,6 @@
   }
   .bg-\[linear-gradient\(1deg\,rgba\(48\,57\,59\,1\)_0\%\,rgba\(185\,251\,106\,1\)_100\%\)\] {
     background-image: linear-gradient(1deg,rgba(48,57,59,1) 0%,rgba(185,251,106,1) 100%);
-  }
-  .bg-\[url\(\)\] {
-    background-image: url();
-  }
-  .bg-\[url\(\.\.\)\] {
-    background-image: url(..);
-  }
-  .bg-\[url\(\.\.\/\)\] {
-    background-image: url(../);
-  }
-  .bg-\[url\(\.\.\/photo\)\] {
-    background-image: url(../photo);
-  }
-  .bg-\[url\(\.\.\/photo\/\)\] {
-    background-image: url(../photo/);
   }
   .bg-\[url\(\.\.\/photo\/banner-rgb\.svg\)\] {
     background-image: url(../photo/banner-rgb.svg);
@@ -632,9 +587,6 @@
   .py-8 {
     padding-block: calc(var(--spacing) * 8);
   }
-  .py-\[0px\] {
-    padding-block: 0px;
-  }
   .py-\[2px\] {
     padding-block: 2px;
   }
@@ -701,38 +653,14 @@
   .pt-\[187px\] {
     padding-top: 187px;
   }
-  .pr-\[2px\] {
-    padding-right: 2px;
-  }
   .pr-\[5px\] {
     padding-right: 5px;
-  }
-  .pr-\[8\] {
-    padding-right: 8;
-  }
-  .pr-\[10px\] {
-    padding-right: 10px;
-  }
-  .pr-\[20px\] {
-    padding-right: 20px;
   }
   .pr-\[23px\] {
     padding-right: 23px;
   }
-  .pr-\[80px\] {
-    padding-right: 80px;
-  }
-  .pr-\[200px\] {
-    padding-right: 200px;
-  }
   .pr-\[250px\] {
     padding-right: 250px;
-  }
-  .pr-\[290px\] {
-    padding-right: 290px;
-  }
-  .pr-\[px\] {
-    padding-right: px;
   }
   .pb-\[10px\] {
     padding-bottom: 10px;
@@ -1069,6 +997,9 @@
     .lg\:px-\[180px\] {
       padding-inline: 180px;
     }
+    .lg\:pr-\[250px\] {
+      padding-right: 250px;
+    }
     .lg\:text-\[22px\] {
       font-size: 22px;
     }
@@ -1094,6 +1025,9 @@
     }
     .xl\:px-\[320px\] {
       padding-inline: 320px;
+    }
+    .xl\:pr-\[250px\] {
+      padding-right: 250px;
     }
     .xl\:text-\[48px\] {
       font-size: 48px;
