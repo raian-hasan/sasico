@@ -207,9 +207,6 @@
   .mt-1 {
     margin-top: var(--spacing);
   }
-  .mt-2 {
-    margin-top: calc(var(--spacing) * 2);
-  }
   .mt-2\.5 {
     margin-top: calc(var(--spacing) * 2.5);
   }
@@ -242,9 +239,6 @@
   }
   .mr-\[6px\] {
     margin-right: 6px;
-  }
-  .mb-2 {
-    margin-bottom: calc(var(--spacing) * 2);
   }
   .mb-2\.5 {
     margin-bottom: calc(var(--spacing) * 2.5);
@@ -285,9 +279,6 @@
   .mb-\[80px\] {
     margin-bottom: 80px;
   }
-  .ml-1 {
-    margin-left: var(--spacing);
-  }
   .ml-1\.5 {
     margin-left: calc(var(--spacing) * 1.5);
   }
@@ -318,9 +309,6 @@
   .inline-flex {
     display: inline-flex;
   }
-  .table {
-    display: table;
-  }
   .h-\[50px\] {
     height: 50px;
   }
@@ -345,20 +333,11 @@
   .max-w-\[550px\] {
     max-width: 550px;
   }
-  .flex-grow {
-    flex-grow: 1;
-  }
   .grow {
     flex-grow: 1;
   }
-  .border-collapse {
-    border-collapse: collapse;
-  }
   .transform {
     transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
-  }
-  .resize {
-    resize: both;
   }
   .grid-cols-1 {
     grid-template-columns: repeat(1, minmax(0, 1fr));
@@ -527,14 +506,8 @@
   .p-\[50px\] {
     padding: 50px;
   }
-  .px-1 {
-    padding-inline: var(--spacing);
-  }
   .px-1\.5 {
     padding-inline: calc(var(--spacing) * 1.5);
-  }
-  .px-2 {
-    padding-inline: calc(var(--spacing) * 2);
   }
   .px-2\.5 {
     padding-inline: calc(var(--spacing) * 2.5);
@@ -659,9 +632,6 @@
   .pr-\[23px\] {
     padding-right: 23px;
   }
-  .pr-\[250px\] {
-    padding-right: 250px;
-  }
   .pb-\[10px\] {
     padding-bottom: 10px;
   }
@@ -762,13 +732,6 @@
   }
   .text-white {
     color: var(--color-white);
-  }
-  .underline {
-    text-decoration-line: underline;
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   .filter {
     filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
@@ -997,9 +960,6 @@
     .lg\:px-\[180px\] {
       padding-inline: 180px;
     }
-    .lg\:pr-\[250px\] {
-      padding-right: 250px;
-    }
     .lg\:text-\[22px\] {
       font-size: 22px;
     }
@@ -1025,9 +985,6 @@
     }
     .xl\:px-\[320px\] {
       padding-inline: 320px;
-    }
-    .xl\:pr-\[250px\] {
-      padding-right: 250px;
     }
     .xl\:text-\[48px\] {
       font-size: 48px;
@@ -1099,11 +1056,6 @@
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;
-}
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
 }
 @property --tw-blur {
   syntax: "*";
@@ -1238,7 +1190,6 @@
       --tw-border-style: solid;
       --tw-leading: initial;
       --tw-font-weight: initial;
-      --tw-outline-style: solid;
       --tw-blur: initial;
       --tw-brightness: initial;
       --tw-contrast: initial;
